@@ -78,6 +78,16 @@
       "icon": "ri-folder-3-line",
       "image": "",
       "videoUrl": "https://youtu.be/2JFycrrh8Dw"
+    },
+    {
+      "title": "Tự động hoá Sap2000",
+      "desc": "Dự án hệ thống tự động hoá vẽ sap2000 theo số liệu và mẫu tham chiếu",
+      "url": "",
+      "adminUrl": "",
+      "githubUrl": "https://github.com/nhattinh486-art/dragonfly-sap2000",
+      "videoUrl": "",
+      "icon": "ri-folder-3-line",
+      "image": ""
     }
   ],
   "social": [
