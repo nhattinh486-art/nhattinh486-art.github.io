@@ -80,11 +80,21 @@
       "videoUrl": "https://youtu.be/2JFycrrh8Dw"
     },
     {
-      "title": "Tự động hoá Sap2000",
-      "desc": "Dự án hệ thống tự động hoá vẽ sap2000 theo số liệu và mẫu tham chiếu",
+      "title": "Dragonfly — Tự Động Hóa SAP2000 Bằng Đội Ngũ 6 AI Agent & MCP",
+      "desc": "Plugin & MCP Server tự động hóa SAP2000 (v15–v26+) bằng 6 AI Agent: đọc video/bản vẽ/Excel/.sdb mẫu để tự dựng mô hình, gán tải, chạy phân tích – thiết kế thép/BTCT, thẩm tra QA độc lập và xuất báo cáo Excel.",
       "url": "",
       "adminUrl": "",
       "githubUrl": "https://github.com/nhattinh486-art/dragonfly-sap2000",
+      "videoUrl": "",
+      "icon": "ri-folder-3-line",
+      "image": ""
+    },
+    {
+      "title": "Tự Động Hóa Autodesk Revit Bằng AI (MCP + Skill Tiếng Việt + Multi-Agent)",
+      "desc": "Giải pháp tự động hóa Revit bằng đội ngũ 6 AI Agent + MCP + Skill tiếng Việt: tự kết nối Revit, phân tích ảnh/video/số liệu, dựng mô hình, triển khai bản vẽ và bóc tách khối lượng Excel, tách riêng 2 bản Nhẹ (máy yếu) & Nặng (máy mạnh).",
+      "url": "",
+      "adminUrl": "",
+      "githubUrl": "https://github.com/nhattinh486-art/revit",
       "videoUrl": "",
       "icon": "ri-folder-3-line",
       "image": ""
