@@ -94,7 +94,7 @@
     },
     {
       "title": "Tự Động Hóa CSI ETABS Bằng AI (MCP + Skill Tiếng Việt + Multi-Agent)",
-      "desc": "Hệ thống tự động hóa phần mềm kết cấu CSI ETABS bằng AI qua Windows COM/OAPI, tích hợp bộ Skill tiếng Việt chuẩn TCVN và đội ngũ Multi-Agent (1 AI Đội trưởng + 4–6 Chuyên viên AI). Hỗ trợ đọc bản vẽ, hình ảnh, video và bảng tính Excel để phân tích phương án, dựng mô hình, gán tải, chạy phân tích/thiết kế và thẩm tra QA tự động. Đóng gói sẵn 2 phiên bản: ETABS Nhẹ (máy RAM 8GB, v19–v22+) và ETABS Nặng (máy RAM 16GB+, v21+, 48 workflow skills & xuất Excel).",
+      "desc": "Tự động hóa CSI ETABS bằng AI (MCP + Skill tiếng Việt TCVN + Multi-Agent): đọc bản vẽ/video/Excel để dựng mô hình, gán tải, phân tích và thẩm tra tự động. Có sẵn 2 bản cho máy yếu và máy mạnh.",
       "url": "",
       "adminUrl": "",
       "githubUrl": "https://github.com/nhattinh486-art/etab",
