@@ -156,7 +156,13 @@
     "LOCKETGOLD",
     "ADMIN"
   ],
-  "music": [],
+  "music": [
+    {
+      "title": "https://vt.tiktok.com/ZSssRvafm/",
+      "artist": "Nhật Tình",
+      "url": "./uploads/music-1796381215421-https___vt.tiktok.com_ZSssRvafm_.mp3"
+    }
+  ],
   "urlGroups": [
     {
       "name": "Bộ URL #1",
