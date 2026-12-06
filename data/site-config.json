@@ -145,7 +145,13 @@
       "fullWidth": true
     }
   ],
-  "dnsServers": [],
+  "dnsServers": [
+    {
+      "name": "Máy Chủ 01",
+      "url": "https://manhlocket.click/kich-hoat#upgrade",
+      "fileUrl": ""
+    }
+  ],
   "shadowrocketUrls": {
     "conf": "https://raw.githubusercontent.com/nhattinh486-art/Module_IOS/refs/heads/main/Nh%E1%BA%ADt_T%C3%ACnh.conf",
     "sgmodule": "https://raw.githubusercontent.com/nhattinh486-art/Module_IOS/refs/heads/main/Nh%E1%BA%ADt_T%C3%ACnh.sgmodule",
